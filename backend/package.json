@@ -1,0 +1,23 @@
+{
+  "name": "mariano-backend",
+  "version": "1.0.0",
+  "description": "API para sistema de gestion de clientes y cuotas",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node scripts/init-db.js",
+    "build": "cd ../frontend && npm install && npm run build",
+    "postinstall": "npm run build && npm run init-db || true"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
