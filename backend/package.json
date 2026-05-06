@@ -8,8 +8,7 @@
     "start": "node server.js",
     "dev": "node --watch server.js",
     "init-db": "node scripts/init-db.js",
-    "build": "cd ../frontend && npm install && npm run build",
-    "postinstall": "npm run build && npm run init-db || true"
+    "build": "cd ../frontend && npm install && npm run build && cd ../backend && npm run init-db"
   },
   "engines": {
     "node": ">=18"
